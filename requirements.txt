@@ -1,0 +1,11 @@
+langchain>=0.3.0
+langchain-openai
+# langchain-pinecone на PyPI для Python 3.14 недоступен (только 0.0.1 с numpy<2). Используем официальный pinecone SDK в коде.
+langchain-community
+langchain-text-splitters
+pinecone>=5.0.0
+numpy>=2.1.0
+beautifulsoup4
+lxml
+python-dotenv
+pyTelegramBotAPI>=4.14.0
